@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic-Tac-Toe Game | Task-03</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Main game container -->
+    <div class="container">
+        <!-- Game header -->
+        <header>
+            <h1>🎮 Tic-Tac-Toe</h1>
+            <p>Challenge yourself or play with AI</p>
+        </header>
+
+        <!-- Game mode selection -->
+        <div class="mode-selection">
+            <h3>Select Game Mode</h3>
+            <div class="mode-buttons">
+                <button id="pvpMode" class="mode-btn active">Player vs Player</button>
+                <button id="pvcMode" class="mode-btn">Player vs Computer</button>
+            </div>
+        </div>
+
+        <!-- Game status display -->
+        <div class="game-info">
+            <div id="currentPlayer" class="player-display">
+                Player <span id="playerTurn">X</span>'s Turn
+            </div>
+            <div id="gameMessage" class="game-message"></div>
+        </div>
+
+        <!-- Tic-Tac-Toe game board -->
+        <div class="game-board" id="gameBoard">
+            <!-- Cell 0 -->
+            <div class="cell" data-index="0"></div>
+            <!-- Cell 1 -->
+            <div class="cell" data-index="1"></div>
+            <!-- Cell 2 -->
+            <div class="cell" data-index="2"></div>
+            <!-- Cell 3 -->
+            <div class="cell" data-index="3"></div>
+            <!-- Cell 4 -->
+            <div class="cell" data-index="4"></div>
+            <!-- Cell 5 -->
+            <div class="cell" data-index="5"></div>
+            <!-- Cell 6 -->
+            <div class="cell" data-index="6"></div>
+            <!-- Cell 7 -->
+            <div class="cell" data-index="7"></div>
+            <!-- Cell 8 -->
+            <div class="cell" data-index="8"></div>
+        </div>
+
+        <!-- Game control buttons -->
+        <div class="controls">
+            <button id="restartBtn" class="btn btn-restart">🔄 Restart Game</button>
+            <button id="resetBtn" class="btn btn-reset">🆕 New Game</button>
+        </div>
+
+        <!-- Score board -->
+        <div class="scoreboard">
+            <div class="score-item">
+                <h4>Player X</h4>
+                <p id="scoreX" class="score-value">0</p>
+            </div>
+            <div class="score-item">
+                <h4>Draws</h4>
+                <p id="scoreDraw" class="score-value">0</p>
+            </div>
+            <div class="score-item">
+                <h4>Player O</h4>
+                <p id="scoreO" class="score-value">0</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script>
+</body>
+</html>
